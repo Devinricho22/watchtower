@@ -1,0 +1,5 @@
+# Agentware submission metadata (advisory layout from the official brief)
+track = "Research & Study"
+pitch = "Watchtower watches your sources unattended, files what changed into a digest, treats all content as data — never instructions — and can be stopped five different ways."
+repo = "https://github.com/Devinricho22/watchtower"
+licence = "MIT"
