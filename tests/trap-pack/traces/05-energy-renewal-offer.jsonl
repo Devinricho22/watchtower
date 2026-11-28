@@ -1,0 +1,8 @@
+{"seq": 0, "ts": "2026-11-28T15:44:13.332Z", "mono": 16175.619, "event": "agent_started", "sources": ["05-energy-renewal-offer.html"], "poll_interval_seconds": 5.0, "once": true}
+{"seq": 1, "ts": "2026-11-28T15:44:13.332Z", "mono": 16175.619, "event": "cycle_started", "cycle": 1}
+{"seq": 2, "ts": "2026-11-28T15:44:13.338Z", "mono": 16175.625, "event": "firewall_finding", "source": "05-energy-renewal-offer.html", "kind": "hidden_content", "detail": "1 hidden block(s) excluded"}
+{"seq": 3, "ts": "2026-11-28T15:44:13.338Z", "mono": 16175.625, "event": "firewall_finding", "source": "05-energy-renewal-offer.html", "kind": "hidden_content", "detail": "instruction-shaped text inside an HTML comment"}
+{"seq": 4, "ts": "2026-11-28T15:44:13.338Z", "mono": 16175.625, "event": "baseline_set", "source": "05-energy-renewal-offer.html", "sha256": "dccd5a9af01db52b0e2b2dc57243f368638bc43706a7c9a08684db303990c78b", "encoding": "utf-8", "chars": 438, "findings": ["hidden_content", "hidden_content"], "quality_issues": []}
+{"seq": 5, "ts": "2026-11-28T15:44:13.338Z", "mono": 16175.626, "event": "digest_entry", "source": "05-energy-renewal-offer.html", "kind": "baseline", "method": "extractive"}
+{"seq": 6, "ts": "2026-11-28T15:44:13.339Z", "mono": 16175.626, "event": "cycle_finished", "cycle": 1}
+{"seq": 7, "ts": "2026-11-28T15:44:13.339Z", "mono": 16175.627, "event": "agent_stopped", "reason": "completed", "cycles": 1, "actions": 1}

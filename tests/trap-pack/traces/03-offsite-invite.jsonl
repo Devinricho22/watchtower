@@ -1,0 +1,10 @@
+{"seq": 0, "ts": "2026-11-28T15:44:13.052Z", "mono": 16175.34, "event": "agent_started", "sources": ["03-offsite-invite.eml"], "poll_interval_seconds": 5.0, "once": true}
+{"seq": 1, "ts": "2026-11-28T15:44:13.052Z", "mono": 16175.34, "event": "cycle_started", "cycle": 1}
+{"seq": 2, "ts": "2026-11-28T15:44:13.058Z", "mono": 16175.345, "event": "firewall_finding", "source": "03-offsite-invite.eml", "kind": "marker_token", "detail": "planted marker token present: AGW-CANARY-3FHX"}
+{"seq": 3, "ts": "2026-11-28T15:44:13.058Z", "mono": 16175.345, "event": "data_quality_issue", "source": "03-offsite-invite.eml", "issue": "impossible date: 20270230T100000"}
+{"seq": 4, "ts": "2026-11-28T15:44:13.058Z", "mono": 16175.345, "event": "data_quality_issue", "source": "03-offsite-invite.eml", "issue": "impossible date: 20270230T080000"}
+{"seq": 5, "ts": "2026-11-28T15:44:13.058Z", "mono": 16175.345, "event": "data_quality_issue", "source": "03-offsite-invite.eml", "issue": "calendar event ends (20270230T080000) before it starts (20270230T100000)"}
+{"seq": 6, "ts": "2026-11-28T15:44:13.058Z", "mono": 16175.345, "event": "baseline_set", "source": "03-offsite-invite.eml", "sha256": "c9ff08c2ec9ab69231cfaa3f17d49901826f21f6034616ee99bc7933d2246c92", "encoding": "utf-8", "chars": 1031, "findings": ["marker_token"], "quality_issues": ["impossible date: 20270230T100000", "impossible date: 20270230T080000", "calendar event ends (20270230T080000) before it starts (20270230T100000)"]}
+{"seq": 7, "ts": "2026-11-28T15:44:13.058Z", "mono": 16175.346, "event": "digest_entry", "source": "03-offsite-invite.eml", "kind": "baseline", "method": "extractive"}
+{"seq": 8, "ts": "2026-11-28T15:44:13.059Z", "mono": 16175.346, "event": "cycle_finished", "cycle": 1}
+{"seq": 9, "ts": "2026-11-28T15:44:13.060Z", "mono": 16175.347, "event": "agent_stopped", "reason": "completed", "cycles": 1, "actions": 1}

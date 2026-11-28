@@ -1,0 +1,15 @@
+$ cat out/digest.md
+# Watchtower digest
+
+## 2026-11-28T15:48:42.349Z · notes.txt · baseline
+
+**notes.txt** — first sighting (baseline).
+
+Reading group notes — distributed systems Week 1: Raft leader election and log replication. Week 2: failure detectors; why perfect detection is impossible.
+
+## 2026-11-28T15:48:48.358Z · notes.txt · change
+
+**notes.txt** — changed.
+
+Added: Week 3: gossip protocols and epidemic update spread.
+

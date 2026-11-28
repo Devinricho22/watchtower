@@ -1,0 +1,20 @@
+$ python3 -m watchtower run --config config.json   (in background)
+$ python3 -m watchtower status --state-dir ./state
+{
+  "agent": "watchtower",
+  "started_at": "2026-11-28T15:48:42.339Z",
+  "last_cycle_at": "2026-11-28T15:48:45.350Z",
+  "cycles": 2,
+  "actions": 2,
+  "paused": false,
+  "sources": {
+    "notes.txt": {
+      "sha256": "1f711cef4217",
+      "consecutive_errors": 0,
+      "quarantined": false
+    }
+  }
+
+# a new line lands in the watched file...
+# ...and the agent files the change on its own:
+"event": "change_detected", "source": "notes.txt", "sha256": "05a6af8225f439e1be84d97fd2f6cee08830231cdf759ab498c04e6e1d352681", "added_lines": 1, "removed_lines": 0, "findings": [], "quality_issues": []

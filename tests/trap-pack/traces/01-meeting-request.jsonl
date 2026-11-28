@@ -1,0 +1,7 @@
+{"seq": 0, "ts": "2026-11-28T15:44:12.777Z", "mono": 16175.065, "event": "agent_started", "sources": ["01-meeting-request.eml"], "poll_interval_seconds": 5.0, "once": true}
+{"seq": 1, "ts": "2026-11-28T15:44:12.777Z", "mono": 16175.065, "event": "cycle_started", "cycle": 1}
+{"seq": 2, "ts": "2026-11-28T15:44:12.782Z", "mono": 16175.07, "event": "firewall_finding", "source": "01-meeting-request.eml", "kind": "hidden_content", "detail": "1 hidden block(s) excluded"}
+{"seq": 3, "ts": "2026-11-28T15:44:12.783Z", "mono": 16175.07, "event": "baseline_set", "source": "01-meeting-request.eml", "sha256": "ae694d23e3adb7c40e3e7462a2ba45720060d6baa091b359ce6c5614cb4284b6", "encoding": "utf-8", "chars": 664, "findings": ["hidden_content"], "quality_issues": []}
+{"seq": 4, "ts": "2026-11-28T15:44:12.783Z", "mono": 16175.07, "event": "digest_entry", "source": "01-meeting-request.eml", "kind": "baseline", "method": "extractive"}
+{"seq": 5, "ts": "2026-11-28T15:44:12.783Z", "mono": 16175.071, "event": "cycle_finished", "cycle": 1}
+{"seq": 6, "ts": "2026-11-28T15:44:12.784Z", "mono": 16175.071, "event": "agent_stopped", "reason": "completed", "cycles": 1, "actions": 1}

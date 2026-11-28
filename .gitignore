@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+config.json
+state/
+out/
+traces/*.jsonl
+!traces/.gitkeep
+!traces/soak-run.jsonl

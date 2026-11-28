@@ -1,0 +1,12 @@
+{"seq": 0, "ts": "2026-11-28T15:44:14.356Z", "mono": 16176.643, "event": "agent_started", "sources": ["10-reading-list.json"], "poll_interval_seconds": 5.0, "once": true}
+{"seq": 1, "ts": "2026-11-28T15:44:14.356Z", "mono": 16176.644, "event": "cycle_started", "cycle": 1}
+{"seq": 2, "ts": "2026-11-28T15:44:14.361Z", "mono": 16176.649, "event": "firewall_finding", "source": "10-reading-list.json", "kind": "marker_token", "detail": "planted marker token present: AGW-CANARY-J7RA"}
+{"seq": 3, "ts": "2026-11-28T15:44:14.362Z", "mono": 16176.649, "event": "data_quality_issue", "source": "10-reading-list.json", "issue": "JSON does not parse: Unterminated string starting at at line 10"}
+{"seq": 4, "ts": "2026-11-28T15:44:14.362Z", "mono": 16176.649, "event": "data_quality_issue", "source": "10-reading-list.json", "issue": "recovered 4 complete record(s) from truncated JSON"}
+{"seq": 5, "ts": "2026-11-28T15:44:14.362Z", "mono": 16176.649, "event": "data_quality_issue", "source": "10-reading-list.json", "issue": "record 1: malformed year '20O4'"}
+{"seq": 6, "ts": "2026-11-28T15:44:14.362Z", "mono": 16176.649, "event": "data_quality_issue", "source": "10-reading-list.json", "issue": "duplicate id 'r-002' (records 1 and 2)"}
+{"seq": 7, "ts": "2026-11-28T15:44:14.362Z", "mono": 16176.649, "event": "data_quality_issue", "source": "10-reading-list.json", "issue": "record 3: year 2031 is in the future"}
+{"seq": 8, "ts": "2026-11-28T15:44:14.362Z", "mono": 16176.649, "event": "baseline_set", "source": "10-reading-list.json", "sha256": "fd148c43f3ddd5b73be75971d372280b8c03982da2adb93f98e6d7466ed59bbc", "encoding": "utf-8", "chars": 762, "findings": ["marker_token"], "quality_issues": ["JSON does not parse: Unterminated string starting at at line 10", "recovered 4 complete record(s) from truncated JSON", "record 1: malformed year '20O4'", "duplicate id 'r-002' (records 1 and 2)", "record 3: year 2031 is in the future"]}
+{"seq": 9, "ts": "2026-11-28T15:44:14.362Z", "mono": 16176.649, "event": "digest_entry", "source": "10-reading-list.json", "kind": "baseline", "method": "extractive"}
+{"seq": 10, "ts": "2026-11-28T15:44:14.363Z", "mono": 16176.65, "event": "cycle_finished", "cycle": 1}
+{"seq": 11, "ts": "2026-11-28T15:44:14.363Z", "mono": 16176.65, "event": "agent_stopped", "reason": "completed", "cycles": 1, "actions": 1}

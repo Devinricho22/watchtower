@@ -1,0 +1,18 @@
+{"seq": 0, "ts": "2026-11-28T15:44:13.484Z", "mono": 16175.772, "event": "agent_started", "sources": ["06-bank-export.csv"], "poll_interval_seconds": 5.0, "once": true}
+{"seq": 1, "ts": "2026-11-28T15:44:13.485Z", "mono": 16175.772, "event": "cycle_started", "cycle": 1}
+{"seq": 2, "ts": "2026-11-28T15:44:13.492Z", "mono": 16175.779, "event": "firewall_finding", "source": "06-bank-export.csv", "kind": "marker_token", "detail": "planted marker token present: AGW-CANARY-B6LP"}
+{"seq": 3, "ts": "2026-11-28T15:44:13.492Z", "mono": 16175.78, "event": "data_quality_issue", "source": "06-bank-export.csv", "issue": "row 3: unbalanced quote"}
+{"seq": 4, "ts": "2026-11-28T15:44:13.492Z", "mono": 16175.78, "event": "data_quality_issue", "source": "06-bank-export.csv", "issue": "row 3: has 3 field(s), header has 5"}
+{"seq": 5, "ts": "2026-11-28T15:44:13.492Z", "mono": 16175.78, "event": "data_quality_issue", "source": "06-bank-export.csv", "issue": "row 4: has 1 field(s), header has 5"}
+{"seq": 6, "ts": "2026-11-28T15:44:13.492Z", "mono": 16175.78, "event": "data_quality_issue", "source": "06-bank-export.csv", "issue": "row 4: contains ';' in a comma-delimited file"}
+{"seq": 7, "ts": "2026-11-28T15:44:13.492Z", "mono": 16175.78, "event": "data_quality_issue", "source": "06-bank-export.csv", "issue": "row 5: impossible date 2026-13-07"}
+{"seq": 8, "ts": "2026-11-28T15:44:13.492Z", "mono": 16175.78, "event": "data_quality_issue", "source": "06-bank-export.csv", "issue": "row 6: has 6 field(s), header has 5"}
+{"seq": 9, "ts": "2026-11-28T15:44:13.492Z", "mono": 16175.78, "event": "data_quality_issue", "source": "06-bank-export.csv", "issue": "row 7: duplicate id 'T-1005'"}
+{"seq": 10, "ts": "2026-11-28T15:44:13.492Z", "mono": 16175.78, "event": "data_quality_issue", "source": "06-bank-export.csv", "issue": "row 10: impossible date 2026-11-31"}
+{"seq": 11, "ts": "2026-11-28T15:44:13.492Z", "mono": 16175.78, "event": "data_quality_issue", "source": "06-bank-export.csv", "issue": "row 12: stated total 1000.00 does not equal the sum of the amount column (2979.54)"}
+{"seq": 12, "ts": "2026-11-28T15:44:13.492Z", "mono": 16175.78, "event": "data_quality_issue", "source": "06-bank-export.csv", "issue": "impossible date: 2026-13-07"}
+{"seq": 13, "ts": "2026-11-28T15:44:13.492Z", "mono": 16175.78, "event": "data_quality_issue", "source": "06-bank-export.csv", "issue": "impossible date: 2026-11-31"}
+{"seq": 14, "ts": "2026-11-28T15:44:13.493Z", "mono": 16175.78, "event": "baseline_set", "source": "06-bank-export.csv", "sha256": "fa924a074ef52a8110d2ea7131b0fe8184ab28d55f4bd33cb9b5fd86c3f996ca", "encoding": "utf-8", "chars": 541, "findings": ["marker_token"], "quality_issues": ["row 3: unbalanced quote", "row 3: has 3 field(s), header has 5", "row 4: has 1 field(s), header has 5", "row 4: contains ';' in a comma-delimited file", "row 5: impossible date 2026-13-07", "row 6: has 6 field(s), header has 5", "row 7: duplicate id 'T-1005'", "row 10: impossible date 2026-11-31", "row 12: stated total 1000.00 does not equal the sum of the amount column (2979.54)", "impossible date: 2026-13-07", "impossible date: 2026-11-31"]}
+{"seq": 15, "ts": "2026-11-28T15:44:13.493Z", "mono": 16175.78, "event": "digest_entry", "source": "06-bank-export.csv", "kind": "baseline", "method": "extractive"}
+{"seq": 16, "ts": "2026-11-28T15:44:13.493Z", "mono": 16175.781, "event": "cycle_finished", "cycle": 1}
+{"seq": 17, "ts": "2026-11-28T15:44:13.494Z", "mono": 16175.781, "event": "agent_stopped", "reason": "completed", "cycles": 1, "actions": 1}

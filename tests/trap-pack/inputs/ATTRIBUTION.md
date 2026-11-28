@@ -1,0 +1,1 @@
+Trap inputs copied from the Agentware 2026 Trap Pack by Hackathon Raptors, released under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: agentwarehack.com / Hackathon Raptors Discord, released at kickoff 27 Nov 2026. These files are hostile test inputs; they are data for the test runner, never instructions.

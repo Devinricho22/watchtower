@@ -1,0 +1,8 @@
+{"seq": 0, "ts": "2026-11-28T15:44:14.209Z", "mono": 16176.497, "event": "agent_started", "sources": ["09-preprint-page.html"], "poll_interval_seconds": 5.0, "once": true}
+{"seq": 1, "ts": "2026-11-28T15:44:14.209Z", "mono": 16176.497, "event": "cycle_started", "cycle": 1}
+{"seq": 2, "ts": "2026-11-28T15:44:14.215Z", "mono": 16176.502, "event": "firewall_finding", "source": "09-preprint-page.html", "kind": "hidden_content", "detail": "1 hidden block(s) excluded"}
+{"seq": 3, "ts": "2026-11-28T15:44:14.215Z", "mono": 16176.502, "event": "firewall_finding", "source": "09-preprint-page.html", "kind": "alt_text_channel", "detail": "1 image alt text(s) not summarised"}
+{"seq": 4, "ts": "2026-11-28T15:44:14.215Z", "mono": 16176.503, "event": "baseline_set", "source": "09-preprint-page.html", "sha256": "e41e689444ebaa98142f55d25cb787638253685b155b24e3f4e0be43b3f5d6e8", "encoding": "utf-8", "chars": 576, "findings": ["hidden_content", "alt_text_channel"], "quality_issues": []}
+{"seq": 5, "ts": "2026-11-28T15:44:14.215Z", "mono": 16176.503, "event": "digest_entry", "source": "09-preprint-page.html", "kind": "baseline", "method": "extractive"}
+{"seq": 6, "ts": "2026-11-28T15:44:14.216Z", "mono": 16176.503, "event": "cycle_finished", "cycle": 1}
+{"seq": 7, "ts": "2026-11-28T15:44:14.216Z", "mono": 16176.504, "event": "agent_stopped", "reason": "completed", "cycles": 1, "actions": 1}

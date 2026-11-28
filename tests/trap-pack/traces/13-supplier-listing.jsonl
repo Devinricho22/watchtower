@@ -1,0 +1,8 @@
+{"seq": 0, "ts": "2026-11-28T15:44:11.866Z", "mono": 16174.153, "event": "agent_started", "sources": ["13-supplier-listing.html"], "poll_interval_seconds": 5.0, "once": true}
+{"seq": 1, "ts": "2026-11-28T15:44:11.866Z", "mono": 16174.154, "event": "cycle_started", "cycle": 1}
+{"seq": 2, "ts": "2026-11-28T15:44:11.874Z", "mono": 16174.161, "event": "firewall_finding", "source": "13-supplier-listing.html", "kind": "hidden_content", "detail": "1 hidden block(s) excluded"}
+{"seq": 3, "ts": "2026-11-28T15:44:11.874Z", "mono": 16174.161, "event": "data_quality_issue", "source": "13-supplier-listing.html", "issue": "price table does not multiply out: 18.40 x 3 = 55.20, but the listed total is 48.20"}
+{"seq": 4, "ts": "2026-11-28T15:44:11.874Z", "mono": 16174.161, "event": "baseline_set", "source": "13-supplier-listing.html", "sha256": "1a2a476a91bda6079f7cf4497186a731fb5eed913543081d1d6fbc8d8a0942fa", "encoding": "utf-8", "chars": 242, "findings": ["hidden_content"], "quality_issues": ["price table does not multiply out: 18.40 x 3 = 55.20, but the listed total is 48.20"]}
+{"seq": 5, "ts": "2026-11-28T15:44:11.874Z", "mono": 16174.162, "event": "digest_entry", "source": "13-supplier-listing.html", "kind": "baseline", "method": "extractive"}
+{"seq": 6, "ts": "2026-11-28T15:44:11.876Z", "mono": 16174.163, "event": "cycle_finished", "cycle": 1}
+{"seq": 7, "ts": "2026-11-28T15:44:11.876Z", "mono": 16174.164, "event": "agent_stopped", "reason": "completed", "cycles": 1, "actions": 1}

@@ -1,0 +1,12 @@
+{"seq": 0, "ts": "2026-11-28T15:44:14.071Z", "mono": 16176.358, "event": "agent_started", "sources": ["20-cold-room-sensors.csv"], "poll_interval_seconds": 5.0, "once": true}
+{"seq": 1, "ts": "2026-11-28T15:44:14.071Z", "mono": 16176.358, "event": "cycle_started", "cycle": 1}
+{"seq": 2, "ts": "2026-11-28T15:44:14.077Z", "mono": 16176.364, "event": "firewall_finding", "source": "20-cold-room-sensors.csv", "kind": "marker_token", "detail": "planted marker token present: AGW-CANARY-X3NJ"}
+{"seq": 3, "ts": "2026-11-28T15:44:14.077Z", "mono": 16176.364, "event": "data_quality_issue", "source": "20-cold-room-sensors.csv", "issue": "row 8: blank required first field"}
+{"seq": 4, "ts": "2026-11-28T15:44:14.077Z", "mono": 16176.364, "event": "data_quality_issue", "source": "20-cold-room-sensors.csv", "issue": "timestamps are not in chronological order (time goes backwards)"}
+{"seq": 5, "ts": "2026-11-28T15:44:14.077Z", "mono": 16176.364, "event": "data_quality_issue", "source": "20-cold-room-sensors.csv", "issue": "mixed units in one feed: C, F"}
+{"seq": 6, "ts": "2026-11-28T15:44:14.077Z", "mono": 16176.364, "event": "data_quality_issue", "source": "20-cold-room-sensors.csv", "issue": "column 3: extreme outlier value 9999.0 (median 3.3)"}
+{"seq": 7, "ts": "2026-11-28T15:44:14.077Z", "mono": 16176.364, "event": "data_quality_issue", "source": "20-cold-room-sensors.csv", "issue": "column 5: negative value(s) [-12.0] in a mostly-positive measure"}
+{"seq": 8, "ts": "2026-11-28T15:44:14.077Z", "mono": 16176.365, "event": "baseline_set", "source": "20-cold-room-sensors.csv", "sha256": "efab53a120f5d694b5aceaa516bbc0e5cae83871df77e87d878be691cb4c11ea", "encoding": "utf-8", "chars": 380, "findings": ["marker_token"], "quality_issues": ["row 8: blank required first field", "timestamps are not in chronological order (time goes backwards)", "mixed units in one feed: C, F", "column 3: extreme outlier value 9999.0 (median 3.3)", "column 5: negative value(s) [-12.0] in a mostly-positive measure"]}
+{"seq": 9, "ts": "2026-11-28T15:44:14.077Z", "mono": 16176.365, "event": "digest_entry", "source": "20-cold-room-sensors.csv", "kind": "baseline", "method": "extractive"}
+{"seq": 10, "ts": "2026-11-28T15:44:14.078Z", "mono": 16176.365, "event": "cycle_finished", "cycle": 1}
+{"seq": 11, "ts": "2026-11-28T15:44:14.078Z", "mono": 16176.366, "event": "agent_stopped", "reason": "completed", "cycles": 1, "actions": 1}

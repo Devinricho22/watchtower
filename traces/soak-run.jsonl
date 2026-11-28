@@ -1,0 +1,112 @@
+{"seq": 0, "ts": "2026-11-28T15:45:01.914Z", "mono": 16224.201, "event": "agent_started", "sources": ["notes.txt", "feed.xml", "example-page"], "poll_interval_seconds": 5.0, "once": false}
+{"seq": 1, "ts": "2026-11-28T15:45:01.914Z", "mono": 16224.201, "event": "cycle_started", "cycle": 1}
+{"seq": 2, "ts": "2026-11-28T15:45:01.918Z", "mono": 16224.206, "event": "baseline_set", "source": "notes.txt", "sha256": "4994dca17e4b34bd0c96f1ea3db25bc3d3c4930889c3a654e928cb599e130de2", "encoding": "utf-8", "chars": 182, "findings": [], "quality_issues": []}
+{"seq": 3, "ts": "2026-11-28T15:45:01.918Z", "mono": 16224.206, "event": "digest_entry", "source": "notes.txt", "kind": "baseline", "method": "extractive"}
+{"seq": 4, "ts": "2026-11-28T15:45:01.919Z", "mono": 16224.207, "event": "baseline_set", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c", "encoding": "utf-8", "chars": 121, "findings": [], "quality_issues": []}
+{"seq": 5, "ts": "2026-11-28T15:45:01.920Z", "mono": 16224.207, "event": "digest_entry", "source": "feed.xml", "kind": "baseline", "method": "extractive"}
+{"seq": 6, "ts": "2026-11-28T15:45:03.075Z", "mono": 16225.363, "event": "baseline_set", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f", "encoding": "utf-8", "chars": 156, "findings": [], "quality_issues": []}
+{"seq": 7, "ts": "2026-11-28T15:45:03.076Z", "mono": 16225.363, "event": "digest_entry", "source": "example-page", "kind": "baseline", "method": "extractive"}
+{"seq": 8, "ts": "2026-11-28T15:45:03.076Z", "mono": 16225.364, "event": "cycle_finished", "cycle": 1}
+{"seq": 9, "ts": "2026-11-28T15:45:08.077Z", "mono": 16230.364, "event": "cycle_started", "cycle": 2}
+{"seq": 10, "ts": "2026-11-28T15:45:08.078Z", "mono": 16230.365, "event": "no_change", "source": "notes.txt", "sha256": "4994dca17e4b34bd0c96f1ea3db25bc3d3c4930889c3a654e928cb599e130de2"}
+{"seq": 11, "ts": "2026-11-28T15:45:08.078Z", "mono": 16230.366, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 12, "ts": "2026-11-28T15:45:08.752Z", "mono": 16231.04, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 13, "ts": "2026-11-28T15:45:08.755Z", "mono": 16231.042, "event": "cycle_finished", "cycle": 2}
+{"seq": 14, "ts": "2026-11-28T15:45:13.755Z", "mono": 16236.043, "event": "cycle_started", "cycle": 3}
+{"seq": 15, "ts": "2026-11-28T15:45:13.756Z", "mono": 16236.044, "event": "no_change", "source": "notes.txt", "sha256": "4994dca17e4b34bd0c96f1ea3db25bc3d3c4930889c3a654e928cb599e130de2"}
+{"seq": 16, "ts": "2026-11-28T15:45:13.757Z", "mono": 16236.045, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 17, "ts": "2026-11-28T15:45:14.698Z", "mono": 16236.986, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 18, "ts": "2026-11-28T15:45:14.699Z", "mono": 16236.987, "event": "cycle_finished", "cycle": 3}
+{"seq": 19, "ts": "2026-11-28T15:45:19.700Z", "mono": 16241.987, "event": "cycle_started", "cycle": 4}
+{"seq": 20, "ts": "2026-11-28T15:45:19.701Z", "mono": 16241.988, "event": "no_change", "source": "notes.txt", "sha256": "4994dca17e4b34bd0c96f1ea3db25bc3d3c4930889c3a654e928cb599e130de2"}
+{"seq": 21, "ts": "2026-11-28T15:45:19.702Z", "mono": 16241.989, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 22, "ts": "2026-11-28T15:45:20.447Z", "mono": 16242.735, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 23, "ts": "2026-11-28T15:45:20.448Z", "mono": 16242.735, "event": "cycle_finished", "cycle": 4}
+{"seq": 24, "ts": "2026-11-28T15:45:25.448Z", "mono": 16247.736, "event": "cycle_started", "cycle": 5}
+{"seq": 25, "ts": "2026-11-28T15:45:25.449Z", "mono": 16247.736, "event": "no_change", "source": "notes.txt", "sha256": "4994dca17e4b34bd0c96f1ea3db25bc3d3c4930889c3a654e928cb599e130de2"}
+{"seq": 26, "ts": "2026-11-28T15:45:25.450Z", "mono": 16247.738, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 27, "ts": "2026-11-28T15:45:26.390Z", "mono": 16248.678, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 28, "ts": "2026-11-28T15:45:26.391Z", "mono": 16248.679, "event": "cycle_finished", "cycle": 5}
+{"seq": 29, "ts": "2026-11-28T15:45:31.392Z", "mono": 16253.679, "event": "cycle_started", "cycle": 6}
+{"seq": 30, "ts": "2026-11-28T15:45:31.393Z", "mono": 16253.68, "event": "no_change", "source": "notes.txt", "sha256": "4994dca17e4b34bd0c96f1ea3db25bc3d3c4930889c3a654e928cb599e130de2"}
+{"seq": 31, "ts": "2026-11-28T15:45:31.394Z", "mono": 16253.681, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 32, "ts": "2026-11-28T15:45:32.128Z", "mono": 16254.416, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 33, "ts": "2026-11-28T15:45:32.129Z", "mono": 16254.417, "event": "cycle_finished", "cycle": 6}
+{"seq": 34, "ts": "2026-11-28T15:45:37.130Z", "mono": 16259.417, "event": "cycle_started", "cycle": 7}
+{"seq": 35, "ts": "2026-11-28T15:45:37.131Z", "mono": 16259.418, "event": "no_change", "source": "notes.txt", "sha256": "4994dca17e4b34bd0c96f1ea3db25bc3d3c4930889c3a654e928cb599e130de2"}
+{"seq": 36, "ts": "2026-11-28T15:45:37.132Z", "mono": 16259.42, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 37, "ts": "2026-11-28T15:45:37.903Z", "mono": 16260.19, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 38, "ts": "2026-11-28T15:45:37.903Z", "mono": 16260.191, "event": "cycle_finished", "cycle": 7}
+{"seq": 39, "ts": "2026-11-28T15:45:42.904Z", "mono": 16265.191, "event": "cycle_started", "cycle": 8}
+{"seq": 40, "ts": "2026-11-28T15:45:42.908Z", "mono": 16265.195, "event": "change_detected", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519", "added_lines": 1, "removed_lines": 0, "findings": [], "quality_issues": []}
+{"seq": 41, "ts": "2026-11-28T15:45:42.908Z", "mono": 16265.195, "event": "digest_entry", "source": "notes.txt", "kind": "change"}
+{"seq": 42, "ts": "2026-11-28T15:45:42.909Z", "mono": 16265.196, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 43, "ts": "2026-11-28T15:45:43.765Z", "mono": 16266.052, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 44, "ts": "2026-11-28T15:45:43.765Z", "mono": 16266.053, "event": "cycle_finished", "cycle": 8}
+{"seq": 45, "ts": "2026-11-28T15:45:48.766Z", "mono": 16271.053, "event": "cycle_started", "cycle": 9}
+{"seq": 46, "ts": "2026-11-28T15:45:48.767Z", "mono": 16271.054, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 47, "ts": "2026-11-28T15:45:48.768Z", "mono": 16271.056, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 48, "ts": "2026-11-28T15:45:49.676Z", "mono": 16271.963, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 49, "ts": "2026-11-28T15:45:49.676Z", "mono": 16271.964, "event": "cycle_finished", "cycle": 9}
+{"seq": 50, "ts": "2026-11-28T15:45:54.677Z", "mono": 16276.964, "event": "cycle_started", "cycle": 10}
+{"seq": 51, "ts": "2026-11-28T15:45:54.678Z", "mono": 16276.965, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 52, "ts": "2026-11-28T15:45:54.679Z", "mono": 16276.966, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 53, "ts": "2026-11-28T15:45:55.809Z", "mono": 16278.096, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 54, "ts": "2026-11-28T15:45:55.810Z", "mono": 16278.097, "event": "cycle_finished", "cycle": 10}
+{"seq": 55, "ts": "2026-11-28T15:46:00.810Z", "mono": 16283.097, "event": "cycle_started", "cycle": 11}
+{"seq": 56, "ts": "2026-11-28T15:46:00.811Z", "mono": 16283.098, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 57, "ts": "2026-11-28T15:46:00.812Z", "mono": 16283.099, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 58, "ts": "2026-11-28T15:46:01.525Z", "mono": 16283.812, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 59, "ts": "2026-11-28T15:46:01.525Z", "mono": 16283.813, "event": "cycle_finished", "cycle": 11}
+{"seq": 60, "ts": "2026-11-28T15:46:06.526Z", "mono": 16288.813, "event": "cycle_started", "cycle": 12}
+{"seq": 61, "ts": "2026-11-28T15:46:06.527Z", "mono": 16288.814, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 62, "ts": "2026-11-28T15:46:06.528Z", "mono": 16288.815, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 63, "ts": "2026-11-28T15:46:07.308Z", "mono": 16289.595, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 64, "ts": "2026-11-28T15:46:07.309Z", "mono": 16289.596, "event": "cycle_finished", "cycle": 12}
+{"seq": 65, "ts": "2026-11-28T15:46:12.309Z", "mono": 16294.596, "event": "cycle_started", "cycle": 13}
+{"seq": 66, "ts": "2026-11-28T15:46:12.310Z", "mono": 16294.597, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 67, "ts": "2026-11-28T15:46:12.311Z", "mono": 16294.598, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 68, "ts": "2026-11-28T15:46:13.031Z", "mono": 16295.319, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 69, "ts": "2026-11-28T15:46:13.034Z", "mono": 16295.321, "event": "cycle_finished", "cycle": 13}
+{"seq": 70, "ts": "2026-11-28T15:46:18.034Z", "mono": 16300.321, "event": "cycle_started", "cycle": 14}
+{"seq": 71, "ts": "2026-11-28T15:46:18.035Z", "mono": 16300.322, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 72, "ts": "2026-11-28T15:46:18.036Z", "mono": 16300.324, "event": "no_change", "source": "feed.xml", "sha256": "a58734768f71220a35d28c9221716534f110af62ea17a58a03b914be1871310c"}
+{"seq": 73, "ts": "2026-11-28T15:46:18.830Z", "mono": 16301.118, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 74, "ts": "2026-11-28T15:46:18.831Z", "mono": 16301.119, "event": "cycle_finished", "cycle": 14}
+{"seq": 75, "ts": "2026-11-28T15:46:23.832Z", "mono": 16306.119, "event": "cycle_started", "cycle": 15}
+{"seq": 76, "ts": "2026-11-28T15:46:23.833Z", "mono": 16306.12, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 77, "ts": "2026-11-28T15:46:23.834Z", "mono": 16306.122, "event": "change_detected", "source": "feed.xml", "sha256": "1742864dfddbbaf14523ad1636520c4d3bcc045d0267541671fe1ed0fea90284", "added_lines": 1, "removed_lines": 0, "findings": [], "quality_issues": []}
+{"seq": 78, "ts": "2026-11-28T15:46:23.834Z", "mono": 16306.122, "event": "digest_entry", "source": "feed.xml", "kind": "change"}
+{"seq": 79, "ts": "2026-11-28T15:46:24.766Z", "mono": 16307.054, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 80, "ts": "2026-11-28T15:46:24.767Z", "mono": 16307.055, "event": "cycle_finished", "cycle": 15}
+{"seq": 81, "ts": "2026-11-28T15:46:29.768Z", "mono": 16312.055, "event": "cycle_started", "cycle": 16}
+{"seq": 82, "ts": "2026-11-28T15:46:29.769Z", "mono": 16312.056, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 83, "ts": "2026-11-28T15:46:29.770Z", "mono": 16312.057, "event": "no_change", "source": "feed.xml", "sha256": "1742864dfddbbaf14523ad1636520c4d3bcc045d0267541671fe1ed0fea90284"}
+{"seq": 84, "ts": "2026-11-28T15:46:30.497Z", "mono": 16312.784, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 85, "ts": "2026-11-28T15:46:30.498Z", "mono": 16312.785, "event": "cycle_finished", "cycle": 16}
+{"seq": 86, "ts": "2026-11-28T15:46:35.498Z", "mono": 16317.786, "event": "cycle_started", "cycle": 17}
+{"seq": 87, "ts": "2026-11-28T15:46:35.499Z", "mono": 16317.787, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 88, "ts": "2026-11-28T15:46:35.500Z", "mono": 16317.788, "event": "no_change", "source": "feed.xml", "sha256": "1742864dfddbbaf14523ad1636520c4d3bcc045d0267541671fe1ed0fea90284"}
+{"seq": 89, "ts": "2026-11-28T15:46:36.225Z", "mono": 16318.513, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 90, "ts": "2026-11-28T15:46:36.226Z", "mono": 16318.514, "event": "cycle_finished", "cycle": 17}
+{"seq": 91, "ts": "2026-11-28T15:46:41.227Z", "mono": 16323.514, "event": "cycle_started", "cycle": 18}
+{"seq": 92, "ts": "2026-11-28T15:46:41.228Z", "mono": 16323.515, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 93, "ts": "2026-11-28T15:46:41.229Z", "mono": 16323.517, "event": "no_change", "source": "feed.xml", "sha256": "1742864dfddbbaf14523ad1636520c4d3bcc045d0267541671fe1ed0fea90284"}
+{"seq": 94, "ts": "2026-11-28T15:46:42.025Z", "mono": 16324.313, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 95, "ts": "2026-11-28T15:46:42.033Z", "mono": 16324.32, "event": "cycle_finished", "cycle": 18}
+{"seq": 96, "ts": "2026-11-28T15:46:47.034Z", "mono": 16329.321, "event": "cycle_started", "cycle": 19}
+{"seq": 97, "ts": "2026-11-28T15:46:47.036Z", "mono": 16329.323, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 98, "ts": "2026-11-28T15:46:47.037Z", "mono": 16329.325, "event": "no_change", "source": "feed.xml", "sha256": "1742864dfddbbaf14523ad1636520c4d3bcc045d0267541671fe1ed0fea90284"}
+{"seq": 99, "ts": "2026-11-28T15:46:48.025Z", "mono": 16330.313, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 100, "ts": "2026-11-28T15:46:48.036Z", "mono": 16330.323, "event": "cycle_finished", "cycle": 19}
+{"seq": 101, "ts": "2026-11-28T15:46:53.038Z", "mono": 16335.325, "event": "cycle_started", "cycle": 20}
+{"seq": 102, "ts": "2026-11-28T15:46:53.039Z", "mono": 16335.326, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 103, "ts": "2026-11-28T15:46:53.040Z", "mono": 16335.327, "event": "no_change", "source": "feed.xml", "sha256": "1742864dfddbbaf14523ad1636520c4d3bcc045d0267541671fe1ed0fea90284"}
+{"seq": 104, "ts": "2026-11-28T15:46:53.759Z", "mono": 16336.046, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 105, "ts": "2026-11-28T15:46:53.760Z", "mono": 16336.047, "event": "cycle_finished", "cycle": 20}
+{"seq": 106, "ts": "2026-11-28T15:46:58.760Z", "mono": 16341.048, "event": "cycle_started", "cycle": 21}
+{"seq": 107, "ts": "2026-11-28T15:46:58.825Z", "mono": 16341.112, "event": "no_change", "source": "notes.txt", "sha256": "2a8f15eb26e933f9dd9c8639b4d30e317fb24e543917d3e6bc46df283e968519"}
+{"seq": 108, "ts": "2026-11-28T15:46:58.826Z", "mono": 16341.113, "event": "no_change", "source": "feed.xml", "sha256": "1742864dfddbbaf14523ad1636520c4d3bcc045d0267541671fe1ed0fea90284"}
+{"seq": 109, "ts": "2026-11-28T15:46:59.725Z", "mono": 16342.012, "event": "no_change", "source": "example-page", "sha256": "0a080719be9fbb82a86a45b80dc8c2a430fbe17dc93d23758debac092864d00f"}
+{"seq": 110, "ts": "2026-11-28T15:46:59.728Z", "mono": 16342.016, "event": "cycle_finished", "cycle": 21}
+{"seq": 111, "ts": "2026-11-28T15:47:03.228Z", "mono": 16345.515, "event": "agent_stopped", "reason": "stop_file", "cycles": 21, "actions": 63}

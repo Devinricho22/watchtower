@@ -1,0 +1,6 @@
+$ python3 -m watchtower stop --state-dir ./state
+STOP file written: ./state/STOP
+# agent process: gone
+
+$ tail -1 traces/trace.jsonl
+{"seq": 18, "ts": "2026-11-28T15:48:54.613Z", "mono": 16456.901, "event": "agent_stopped", "reason": "stop_file", "cycles": 5, "actions": 5}

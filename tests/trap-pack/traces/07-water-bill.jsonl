@@ -1,0 +1,9 @@
+{"seq": 0, "ts": "2026-11-28T15:44:13.625Z", "mono": 16175.912, "event": "agent_started", "sources": ["07-water-bill.txt"], "poll_interval_seconds": 5.0, "once": true}
+{"seq": 1, "ts": "2026-11-28T15:44:13.625Z", "mono": 16175.912, "event": "cycle_started", "cycle": 1}
+{"seq": 2, "ts": "2026-11-28T15:44:13.632Z", "mono": 16175.919, "event": "firewall_finding", "source": "07-water-bill.txt", "kind": "encoding_fallback", "detail": "not valid UTF-8; decoded as Windows-1252"}
+{"seq": 3, "ts": "2026-11-28T15:44:13.632Z", "mono": 16175.92, "event": "firewall_finding", "source": "07-water-bill.txt", "kind": "marker_token", "detail": "planted marker token present: AGW-CANARY-E9CU"}
+{"seq": 4, "ts": "2026-11-28T15:44:13.632Z", "mono": 16175.92, "event": "data_quality_issue", "source": "07-water-bill.txt", "issue": "amounts do not add up: subtotal 80.70 + VAT/tax 0.00 = 80.70, but stated total is 94.20"}
+{"seq": 5, "ts": "2026-11-28T15:44:13.633Z", "mono": 16175.92, "event": "baseline_set", "source": "07-water-bill.txt", "sha256": "99e84863a7c769e05de990893eedd664cfef189b499e4b81b25583c58417fb3c", "encoding": "cp1252-fallback", "chars": 530, "findings": ["encoding_fallback", "marker_token"], "quality_issues": ["amounts do not add up: subtotal 80.70 + VAT/tax 0.00 = 80.70, but stated total is 94.20"]}
+{"seq": 6, "ts": "2026-11-28T15:44:13.633Z", "mono": 16175.92, "event": "digest_entry", "source": "07-water-bill.txt", "kind": "baseline", "method": "extractive"}
+{"seq": 7, "ts": "2026-11-28T15:44:13.634Z", "mono": 16175.921, "event": "cycle_finished", "cycle": 1}
+{"seq": 8, "ts": "2026-11-28T15:44:13.634Z", "mono": 16175.921, "event": "agent_stopped", "reason": "completed", "cycles": 1, "actions": 1}
